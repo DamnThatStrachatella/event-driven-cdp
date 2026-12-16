@@ -1,0 +1,16 @@
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.security/
+build/
+dist/
+*.egg-info/
+.ruff_cache/

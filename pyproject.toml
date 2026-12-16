@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "event-driven-crm"
+version = "0.1.0"
+description = "Scoped CRM events, consent-aware message intents and auditable attribution"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+crm-demo = "crm_core.demo:main"
+crm-dashboard = "crm_core.dashboard:main"
+
+[tool.setuptools.packages.find]
+include = ["crm_core*"]
+
+[tool.setuptools.package-data]
+crm_core = ["web/*.html", "web/*.css", "web/*.js"]
