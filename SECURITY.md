@@ -13,4 +13,4 @@ The optional dashboard binds only to `127.0.0.1`. It checks Host, a random per-s
 - No model/provider calls, production credentials or source archives are included.
 - The release gate runs trusted local commands. It is not an OS sandbox for hostile dependencies or code.
 
-Do not submit secrets or personal data in issues. Report security concerns privately through this repository's Security tab: <https://github.com/DamnThatStrachatella/event-driven-crm/security/advisories>. Private vulnerability reporting is enabled for this repository.
+Do not submit secrets or personal data in issues. Report security concerns privately through this repository's Security tab: <https://github.com/DamnThatStrachatella/event-driven-cdp/security/advisories>. Private vulnerability reporting is enabled for this repository.

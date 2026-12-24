@@ -1,4 +1,4 @@
-# Event-driven CRM
+# Event-Driven CDP — Customer Journeys & Attribution
 
 [Business logic and executable coverage](docs/CASE-MAP.md) — what this reference implements, where it is tested, and what remains outside its scope.
 
@@ -8,9 +8,11 @@ Follow one customer through identity resolution, audience selection, dispatch ch
 
 Python · SQLite · identity resolution · replay-safe ingestion · message intents · read-only operations
 
-![Customer journey: actual pipeline transitions and unchanged revenue after source retries](docs/assets/journey-flow.gif)
+[![How customer events lead to a consent check and purchase attribution](docs/assets/cdp-overview.gif)](docs/assets/cdp-overview.gif)
 
-Recorded from the runnable interface, paced for readability — not a latency benchmark. Inputs and sends are synthetic; ingestion, identity, audience checks, replay protection and attribution actually run. The animation is a 1,429,168-byte (~1.4 MB) GIF; rendering may vary across clients.
+*Illustrated overview · 34.1 MB*
+
+This local demo implements a subset of a customer data platform. Events and deliveries are synthetic. Identity resolution, consent checks and attribution run locally.
 
 [Full-size conversion evidence](docs/assets/journey-conversion.png) · [Walkthrough and reproduction](docs/JOURNEY-DEMO.md)
 

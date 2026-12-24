@@ -54,4 +54,6 @@ The browser script needs Playwright plus an installed Chromium browser; PYTHON a
 
 The browser check exercises autoplay/pause, manual stepping, node inspection, successful conversion, replay, independent app switching, both suppression branches, JSON export, the original screen and a 390px mobile viewport. It blocks and counts external requests and records JavaScript errors. Screenshots, frames, a report and server logs are saved locally. This is functional evidence, not a production security/capacity or accessibility audit.
 
-The README GIF is encoded from the actual successful run and its source replay. Guard-branch screenshots document the blocked paths separately. No paid model calls are needed.
+![Customer journey replay](assets/journey-flow.gif)
+
+The GIF above is encoded from the actual successful run and its source replay. Guard-branch screenshots document the blocked paths separately. No paid model calls are needed.
